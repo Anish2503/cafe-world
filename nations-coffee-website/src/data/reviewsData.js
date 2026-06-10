@@ -1,0 +1,42 @@
+export const reviews = [
+  {
+    id: 1,
+    name: "Priya Sharma",
+    role: "Regular Customer",
+    rating: 5,
+    text: "Perfect place & food, good hygiene, pretty staffs and nice service. The coffee here is absolutely exceptional — every sip feels like a warm hug. I visit Nations Coffee at least twice a week now!",
+    avatar: null,
+  },
+  {
+    id: 2,
+    name: "Arjun Mehta",
+    role: "Coffee Enthusiast",
+    rating: 5,
+    text: "Very humble staff and very tasty coffee with soothing environment. The latte art they create is Instagram-worthy. Nations Coffee has truly elevated the coffee culture in Ranchi.",
+    avatar: null,
+  },
+  {
+    id: 3,
+    name: "Sneha Gupta",
+    role: "Food Blogger",
+    rating: 5,
+    text: "The ambiance, place and vibe is so peaceful that you can sit for hours. Whether you're working or catching up with friends, this cafe has the perfect atmosphere for every occasion.",
+    avatar: null,
+  },
+  {
+    id: 4,
+    name: "Rahul Verma",
+    role: "Architect",
+    rating: 5,
+    text: "Nations Coffee is my go-to workspace. The Wi-Fi is reliable, the cappuccino is perfect, and the staff always makes you feel welcome. A hidden gem in Ranchi that deserves more recognition.",
+    avatar: null,
+  },
+  {
+    id: 5,
+    name: "Ananya Singh",
+    role: "Student",
+    rating: 4,
+    text: "Such a cozy little haven! The cold brew is to die for and the pastries are fresh daily. The prices are very reasonable for the quality you get. Highly recommended for anyone who loves good coffee!",
+    avatar: null,
+  },
+];

@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 \"C:\\\\Users\\\\sunej\\\\.claude\\\\skills\\\\ui-ux-pro-max\\\\scripts\\\\search.py\" \"premium coffee cafe restaurant elegant warm\" --design-system -p \"Nations Coffee\")",
+      "Bash(dir C:\\\\Users\\\\sunej\\\\OneDrive\\\\Documents\\\\freelance\\\\nations-coffee *)",
+      "PowerShell(npm *)",
+      "Bash(python \"C:\\\\Users\\\\sunej\\\\.claude\\\\skills\\\\ui-ux-pro-max\\\\scripts\\\\search.py\" \"premium coffee cafe restaurant elegant warm\" --design-system -p \"Nations Coffee\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5173/)",
+      "Bash(curl *)",
+      "Bash(node -e \"require\\('playwright'\\)\")"
+    ]
+  }
+}
